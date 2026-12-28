@@ -1,10 +1,10 @@
 module github.com/digitalocean/app_action
 
-go 1.23.0
+go 1.25
 
 require (
 	github.com/digitalocean/godo v1.165.1
-	github.com/sethvargo/go-githubactions v1.3.0
+	github.com/sethvargo/go-githubactions v1.4.0
 	github.com/stretchr/testify v1.10.0
 	sigs.k8s.io/yaml v1.4.0
 )
